@@ -1,0 +1,35 @@
+.bulb-img{
+   height:300px;
+}
+
+.container{
+   height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.subContainer{
+  border: 2px solid;
+  border-radius: 20px;
+  padding: 20px;
+  background-color: #F7F7F7;
+  box-shadow:5px 5px 15px gray;
+  
+}
+.btn-container{
+   border: 1px solid;
+   margin:20px;
+    border-radius: 15px;
+   padding: 10px;
+}
+
+.buttons{
+   display: flex;
+   justify-content: center;
+   gap: 5px;
+}
+
+.para{
+   text-align: center;
+}
